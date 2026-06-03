@@ -1,0 +1,174 @@
+Ecuador #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",A&E (81w)
+http://157.100.248.242:8880/play/a09a/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",A&E HD (81w)
+http://157.100.248.242:8880/play/a09b/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",AM Continental (81w)
+http://157.100.248.242:8880/play/a0co/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",AXN (81w)
+http://157.100.248.242:8880/play/a09g/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",AXN HD (81w)
+http://157.100.248.242:8880/play/a07f/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Adult swim (81w)
+http://157.100.248.242:8880/play/a09c/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Adult swim HD (81w)
+http://157.100.248.242:8880/play/a09d/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Allegro TV (81w)
+http://157.100.248.242:8880/play/a0dk/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",America TV (81w)
+http://157.100.248.242:8880/play/a09e/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",America TV HD (81w)
+http://157.100.248.242:8880/play/a09f/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",CNN Espanol (81w)
+http://157.100.248.242:8880/play/a09p/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Canal 4 (uy) (81w)
+http://157.100.248.242:8880/play/a0c4/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Canal Ciudad (81w)
+http://157.100.248.242:8880/play/a09j/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Cartoon (81w)
+http://157.100.248.242:8880/play/a09k/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Cartoon HD (81w)
+http://157.100.248.242:8880/play/a09l/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Cinecanal (81w)
+http://157.100.248.242:8880/play/a09m/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Cinecanal HD (81w)
+http://157.100.248.242:8880/play/a09n/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Cinemax (81w)
+http://157.100.248.242:8880/play/a09o/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",D-Sports 1 HD (uy) (81w)
+http://157.100.248.242:8880/play/a0dj/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",DeporTV (81w)
+http://157.100.248.242:8880/play/a09q/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Disc Channel (81w)
+http://157.100.248.242:8880/play/a09s/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Disc Channel HD (81w)
+http://157.100.248.242:8880/play/a09t/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Disc H&H (81w)
+http://157.100.248.242:8880/play/a09u/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Disc H&H HD (81w)
+http://157.100.248.242:8880/play/a09v/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Disc Kids (81w)
+http://157.100.248.242:8880/play/a09w/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Disney Junior (81w)
+http://157.100.248.242:8880/play/a09x/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",E! (81w)
+http://157.100.248.242:8880/play/a09y/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",ESPN 1 (81w)
+http://157.100.248.242:8880/play/a0a5/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",ESPN 1 HD (81w)
+http://157.100.248.242:8880/play/a0a6/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",ESPN 2 (81w)
+http://157.100.248.242:8880/play/a0a7/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",ESPN 2 HD (81w)
+http://157.100.248.242:8880/play/a0a8/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",ESPN 3 (81w)
+http://157.100.248.242:8880/play/a0a9/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",ESPN 3 HD (81w)
+http://157.100.248.242:8880/play/a0aa/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",ESPN 4 HD (81w)
+http://157.100.248.242:8880/play/a0ab/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",ESPN Premium HD (81w)
+http://157.100.248.242:8880/play/a0ac/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",El Gourmet (81w)
+http://157.100.248.242:8880/play/a09z/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",El Nueve 1 HD (81w)
+http://157.100.248.242:8880/play/a0a0/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",El Nueve 2 HD (81w)
+http://157.100.248.242:8880/play/a0a1/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",El Trece 1 HD (81w)
+http://157.100.248.242:8880/play/a0a2/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",El Trece 2 HD (81w)
+http://157.100.248.242:8880/play/a0a3/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",El Trece Inter (uy) (81w)
+http://157.100.248.242:8880/play/a0ds/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Estrellas (81w)
+http://157.100.248.242:8880/play/a0ad/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Europa (81w)
+http://157.100.248.242:8880/play/a0ae/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Eventos 1 HD (ar) (81w)
+http://157.100.248.242:8880/play/a0af/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Eventos 1 HD (uy) (81w)
+http://157.100.248.242:8880/play/a0dn/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Eventos 2 HD (ar) (81w)
+http://157.100.248.242:8880/play/a0de/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",FM 100 (81w)
+http://157.100.248.242:8880/play/a0cn/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Fox Sports 1 HD
+http://157.100.248.242:8880/play/a0dv/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Fox Sports 2 (81w)
+http://157.100.248.242:8880/play/a0ak/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Fox Sports 2 HD (81w)
+http://157.100.248.242:8880/play/a0al/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",HBO 1 (81w)
+http://157.100.248.242:8880/play/a0am/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",HBO 2 (81w)
+http://157.100.248.242:8880/play/a0an/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",HBO Family (81w)
+http://157.100.248.242:8880/play/a0ao/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",HBO Plus (81w)
+http://157.100.248.242:8880/play/a0ap/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",History (81w)
+http://157.100.248.242:8880/play/a0aq/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",History HD (81w)
+http://157.100.248.242:8880/play/a0b7/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Kidoo HD
+http://157.100.248.242:8880/play/a0du/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",La Tele (uy) (81w)
+http://157.100.248.242:8880/play/a0ar/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Lifetime (81w)
+http://157.100.248.242:8880/play/a0as/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Mitre AM790 (81w)
+http://157.100.248.242:8880/play/a0cm/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Nat Geo (81w)
+http://157.100.248.242:8880/play/a0au/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Nat Geo HD (81w)
+http://157.100.248.242:8880/play/a0av/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Nick Jr (81w)
+http://157.100.248.242:8880/play/a0aw/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Nickelodeon (81w)
+http://157.100.248.242:8880/play/a0ax/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Saeta Canal 10 (uy) (81w)
+http://157.100.248.242:8880/play/a0c5/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Sony (81w)
+http://157.100.248.242:8880/play/a0az/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Sony HD (81w)
+http://157.100.248.242:8880/play/a0b0/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Sony Movies HD (81w)
+http://157.100.248.242:8880/play/a09r/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Star Channel (81w)
+http://157.100.248.242:8880/play/a0b1/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Star Channel HD (81w)
+http://157.100.248.242:8880/play/a0b2/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",TN (81w)
+http://157.100.248.242:8880/play/a0b8/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",TN HD (81w)
+http://157.100.248.242:8880/play/a0b9/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",TNT (81w)
+http://157.100.248.242:8880/play/a0ba/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",TNT HD (81w)
+http://157.100.248.242:8880/play/a0bb/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",TNT Novelas HD (81w)
+http://157.100.248.242:8880/play/a0bc/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",TNT Series (81w)
+http://157.100.248.242:8880/play/a0bd/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",TNT Series HD (81w)
+http://157.100.248.242:8880/play/a0be/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",TV Publica (81w)
+http://157.100.248.242:8880/play/a0bf/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",TV Publica HD (81w)
+http://157.100.248.242:8880/play/a0bg/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",TVE (81w)
+http://157.100.248.242:8880/play/a0bh/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Telefe HD (81w)
+http://157.100.248.242:8880/play/a0ce/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Telefe Inter (uy) (81w)
+http://157.100.248.242:8880/play/a0dt/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Universal (81w)
+http://157.100.248.242:8880/play/a0bi/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Universal HD (81w)
+http://157.100.248.242:8880/play/a0bj/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Warner (81w)
+http://157.100.248.242:8880/play/a0bm/index.m3u8?h
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="",Warner HD (81w)
+http://157.100.248.242:8880/play/a0bn/index.m3u8?h
+
